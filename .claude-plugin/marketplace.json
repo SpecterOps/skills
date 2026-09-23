@@ -58,6 +58,13 @@
       "category": "security"
     },
     {
+      "name": "bloodhound-development",
+      "source": "./plugins/bloodhound-development",
+      "description": "Bootstrap, isolate, validate, review, and test BloodHound Enterprise and Community Edition development work.",
+      "version": "0.1.0",
+      "category": "productivity"
+    },
+    {
       "name": "payloads",
       "source": "./plugins/payloads",
       "description": "Reusable Electron payload packaging, persistence, audit, and discovery workflows.",
