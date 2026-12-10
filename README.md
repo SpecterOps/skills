@@ -1,5 +1,9 @@
 # SpecterOps Skills
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/SpecterOps/skills/version.svg)](https://yarkr.com/arks/specterops/skills)
+<!-- yarkr:badges:end -->
+
 Reusable agent skills, plugins, and agent definitions for SpecterOps.
 
 ## Use With Codex
@@ -97,6 +101,38 @@ For local testing:
 ```bash
 npx skills add /Users/<user>/Projects/skills --list
 ```
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/specterops/skills), so its skills and agents install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync specterops/skills
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:specterops/skills/azurehound-analysis
+npx yarkr-cli add skill:specterops/skills/beacon-object-file-development
+npx yarkr-cli add skill:specterops/skills/bhe-dev-bootstrap
+```
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add specterops/skills
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/specterops/skills`.
+<!-- yarkr:install:end -->
 
 ## Contributing
 
