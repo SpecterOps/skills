@@ -30,10 +30,6 @@ surfaces = ["codex", "claude"]
 mcp = "Manual"
 
 [[plugins]]
-name = "bloodhound-development"
-surfaces = ["codex", "claude"]
-
-[[plugins]]
 name = "payloads"
 surfaces = ["codex", "claude"]
 
